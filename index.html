@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Workspace Pro</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>AI Pro</h2>
+    <ul>
+        <li onclick="showSection('sentiment')">😊 Sentiment</li>
+        <li onclick="showSection('summary')">📄 Summarizer</li>
+        <li onclick="showSection('chat')">🤖 Chatbot</li>
+        <li onclick="showSection('voice')">🎤 Speech</li>
+        
+    </ul>
+</div>
+
+<div class="main">
+
+    <h1>🚀 AI Workspace Pro</h1>
+
+    <div id="sentiment" class="section active">
+        <h2>Sentiment Analysis</h2>
+        <input id="sentText" placeholder="Enter text">
+        <button onclick="checkSentiment()">Analyze</button>
+        <p id="sentResult"></p>
+    </div>
+
+    <div id="summary" class="section">
+        <h2>Text Summarizer</h2>
+        <textarea id="sumText"></textarea>
+        <button onclick="summarizeText()">Summarize</button>
+        <p id="sumResult"></p>
+    </div>
+
+    <div id="chat" class="section">
+        <h2>AI Chatbot</h2>
+        <input id="chatInput" placeholder="Ask anything...">
+        <button onclick="chatAI()">Send</button>
+        <p id="chatResult"></p>
+    </div>
+
+    <div id="voice" class="section">
+        <h2>Speech to Text</h2>
+        <button onclick="startListening()">🎤 Start Speaking</button>
+        <p id="voiceResult"></p>
+    </div>
+
+    
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
